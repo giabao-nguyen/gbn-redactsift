@@ -68,3 +68,36 @@ The first milestone covers:
 
 ```bash
 flutter pub get
+```
+
+### Check the project
+
+```bash
+dart format .
+flutter analyze
+flutter test
+```
+
+### Run on Windows
+
+```bash
+flutter run -d windows
+```
+
+Android run instructions will be added after the first emulator and physical-device tests are completed.
+
+## Important limitation
+
+GBN RedactSift may not detect every piece of sensitive information. Users must review all results before sharing cleaned content.
+
+## Contributing
+
+Contribution guidelines and issue templates will be added during the initial development phase.
+
+Do not include real personal information, credentials, API keys, tokens, or unredacted private documents in issues, discussions, test files, or pull requests.
+
+## Licence
+
+The source code is licensed under the MIT License.
+
+The MIT License applies to the source code only. It does not grant permission to use the names **GBN Apps**, **GBN RedactSift**, or their associated logos and brand assets.
