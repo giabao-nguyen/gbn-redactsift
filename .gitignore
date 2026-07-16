@@ -63,3 +63,6 @@ test_data/private/
 # Local reports and temporary project notes
 environment-reports/
 00_PROJECT_IDENTITY.txt
+
+# Flutter generated files for Windows
+/windows/flutter/generated_*
